@@ -12,3 +12,4 @@ Bienvenue dans mon premier projet Git !
 Je découvre le fonctionnement des branches Git.
 
 Version main : je travaille sur la branche principale.
+
