@@ -6,3 +6,7 @@ Bienvenue dans mon premier projet Git !
 - Apprendre Git
 - Comprendre Github 
 - Maîtriser les commandes Git
+
+## Branche develop
+
+Je découvre le fonctionnement des branches Git.
