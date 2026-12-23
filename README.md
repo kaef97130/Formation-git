@@ -4,5 +4,5 @@ Bienvenue dans mon premier projet Git !
 
 ## Objectifs
 - Apprendre Git
-- Comprendre GitHub
+- Comprendre gitlab
 - Maîtriser les commandes Git
