@@ -10,3 +10,5 @@ Bienvenue dans mon premier projet Git !
 ## Branche develop
 
 Je découvre le fonctionnement des branches Git.
+
+Version main : je travaille sur la branche principale.
