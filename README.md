@@ -12,3 +12,4 @@ Bienvenue dans mon premier projet Git !
 Je découvre le fonctionnement des branches Git.
 
 Version develop : je travaille sur la branche de développement.
+Je découvre les Pull Requests sur GitHub.
