@@ -19,3 +19,4 @@ Version develop : je travaille sur la branche de développement.
 Je découvre les Pull Requests sur GitHub.
 Je suis en train d'apprendre la commande git stash.
 32b0844 (Ajout explication git stash)
+Je découvre la différence entre git merge et git rebase.
