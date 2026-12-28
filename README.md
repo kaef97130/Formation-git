@@ -28,3 +28,5 @@ je découvre le fonctionnement de git rebase
 
 je découvre le fonctionnement de git rebase 
  d195f7a (je découvre le fontionnement de git rebase)
+
+je découvre git directement depuis visual studio code
